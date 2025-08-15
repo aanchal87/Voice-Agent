@@ -54,7 +54,7 @@ project/
 
 1️⃣ **Clone the repository**
 ```bash
-git clone https://github.com/kundanmehta01/voice-agent.git
+git clone https://github.com/aanchal87/Voice-Agent.git
 cd voice-echo-bot
 
 2️⃣ Create a virtual environment
